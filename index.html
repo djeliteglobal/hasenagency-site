@@ -98,6 +98,30 @@
         .btn-whatsapp { background: var(--accent-green); color: #062a14; font-weight: 700; box-shadow: 0 4px 20px rgba(37, 211, 102, 0.35); }
         .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5); }
 
+    /* Announcement Bar: Annual Prepay */
+    .announcement-bar {
+        background: linear-gradient(135deg, var(--primary), var(--primary-light));
+        color: white;
+        padding: 10px 24px;
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        border-bottom: 1px solid var(--border);
+    }
+    .announcement-bar span { flex: 1; }
+    .announcement-link {
+        color: white;
+        text-decoration: underline;
+        font-weight: 800;
+        transition: opacity 0.2s;
+        white-space: nowrap;
+    }
+    .announcement-link:hover { opacity: 0.85; }
+
         /* Hero */
         .hero { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding-top: 72px; text-align: center; overflow: hidden; }
         .aurora { position: absolute; inset: 0; z-index: 0; overflow: hidden; mask-image: radial-gradient(ellipse at top, black 40%, transparent 70%); -webkit-mask-image: radial-gradient(ellipse at top, black 40%, transparent 70%); }
@@ -176,7 +200,7 @@
 
         /* Pricing - Simple: Pilot + Retainer */
         .pricing-section { background: transparent; }
-        .pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 900px; margin: 0 auto; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1200px; margin: 0 auto; }
         .pricing-card { padding: 40px 32px; position: relative; display: flex; flex-direction: column; }
         .pricing-card.popular { border: 1px solid var(--primary); box-shadow: 0 0 40px rgba(124,58,237,0.15); background: rgba(20,20,20,0.9); }
         .popular-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; font-size: 0.7rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; text-transform: uppercase; letter-spacing: 1px; }
@@ -218,6 +242,11 @@
     </style>
 </head>
 <body>
+    <!-- Announcement Bar: Annual Prepay -->
+    <div class="announcement-bar reveal">
+        <span>🔥 ANNUAL PREPAY — Pay for 10 months, get 12. Two months FREE on your AI reception retainer.</span>
+        <a href="#pricing" class="announcement-link">See pricing →</a>
+    </div>
 
     <!-- Navbar -->
     <nav id="navbar">
@@ -405,7 +434,7 @@
     <section id="pricing" class="pricing-section py-24 px-6">
         <div class="container">
             <h2 class="section-title reveal">Pricing That Pays For Itself</h2>
-            <p class="section-subtitle reveal">No hidden fees. No annual contracts. Cancel anytime.</p>
+            <p class="section-subtitle reveal">No hidden fees. Monthly or annual prepay (12 for 10 — two months free).</p>
             
             <div class="pricing-grid">
                 <!-- Pilot -->
@@ -441,6 +470,24 @@
                         <li>Quarterly strategy review</li>
                     </ul>
                     <a href="https://wa.me/5521999340899?text=Hi!%20I%20want%20your%20%24997%2Fmo%20Service" target="_blank" rel="noopener" class="btn btn-whatsapp pricing-btn">Start $997/mo Service →</a>
+                </div>
+                <!-- Annual Retainer (12 for 10) -->
+                <div class="pricing-card glass reveal" style="border:1px solid var(--secondary); box-shadow:0 0 40px rgba(6,182,212,0.15); background:rgba(20,20,20,0.95);">
+                    <div class="popular-badge" style="background:var(--secondary);">Best Value — Annual</div>
+                    <h3 class="pricing-title">Annual Retainer</h3>
+                    <div class="pricing-price">$9,970<span>/year (12 for 10)</span></div>
+                    <p class="pricing-sub">Pay for 10 months, get 12 — two months FREE. Everything in Monthly Retainer, billed once.</p>
+                    <ul class="pricing-features">
+                        <li>AI receptionist 24/7/365</li>
+                        <li>Unlimited calls & appointments</li>
+                        <li>Weekly script optimization</li>
+                        <li>Advanced analytics dashboard</li>
+                        <li>CRM sync (GoHighLevel, HubSpot, etc.)</li>
+                        <li>Priority support (Slack + phone)</li>
+                        <li>Quarterly strategy review</li>
+                        <li>Two months free vs monthly billing</li>
+                    </ul>
+                    <a href="https://wa.me/5521999340899?text=Hi!%20I%20want%20the%20Annual%20Retainer%20(12%20for%2010)%20-%20%249%2C970%2Fyear" target="_blank" rel="noopener" class="btn btn-whatsapp pricing-btn">Get Annual Retainer →</a>
                 </div>
             </div>
         </div>
